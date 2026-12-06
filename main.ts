@@ -38,12 +38,15 @@
 //      parse (criterion 3).
 // Chosen: A. It is the only angle that is unmistakably a warning label,
 // funny before it is clever, and ends on its hardest number.
+// Revision: "charges ... and still ships" cuts the manual-speak padding
+// ("requires 8 hours of charging ... every morning") so the punchline
+// arrives sooner and hits harder; fewer bytes for the size tiebreak.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "WARNING: Human requires 8 hours of charging nightly yet ships every morning at 40% battery.";
+  "WARNING: Human charges 8 hours nightly and still ships at 40% battery.";
 const MAX = 200;
 
 function validate(text: string): string[] {
